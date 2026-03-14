@@ -1,0 +1,1776 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8R8d0nK3QfM7VYJ8ABYxR6i5q9M1QmA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <div class="brand-wrap">
+            <i class="fa-solid fa-lock lock"></i>
+            <a class="navbar-brand" href="home.html">Brand</a>
+          </div>
+
+          <form class="d-flex mx-5 header-search-form" novalidate>
+            <input
+              id="headerSearchInput"
+              class="form-control head"
+              type="text"
+              placeholder="Search"
+            />
+
+            <div class="dropdown">
+              <button
+                class="btn1 dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+              >
+                All category
+              </button>
+
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">SmartWatches</a></li>
+                <li><a class="dropdown-item" href="#">Laptops</a></li>
+                <li><a class="dropdown-item" href="#">Cameras</a></li>
+                <li><a class="dropdown-item" href="#">Headphones</a></li>
+              </ul>
+            </div>
+
+            <button
+              id="headerSearchBtn"
+              class="btn btn-primary btn2"
+              type="button"
+            >
+              Search
+            </button>
+          </form>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarTogglerDemo02"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+            <ul class="navbar-nav me-auto d-flex flex-row">
+              <li class="nav-item text-center mx-3">
+                <i class="fa-solid fa-person icon"></i>
+                <a class="nav-link1 active name d-block">Person</a>
+              </li>
+
+              <li class="nav-item text-center mx-3">
+                <i class="fa-solid fa-message icon"></i>
+                <a class="nav-link1 d-block name">Message</a>
+              </li>
+              <li class="nav-item text-center mx-3">
+                <i
+                  class="fa-solid fa-heart icon"
+                  style="color: rgb(144, 144, 144)"
+                ></i>
+                <a class="nav-link1 d-block name">Orders</a>
+              </li>
+              <li class="nav-item text-center mx-3">
+                <i
+                  class="fa-solid fa-cart-arrow-down icon"
+                  style="color: rgb(144, 144, 144)"
+                ></i>
+                <a class="nav-link1 d-block name">My cart</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="all-category d-flex align-items-center">
+        <i class="fa fa-bars ms-5"></i>
+        <span class="me-3">All category</span>
+
+        <ul class="list-unstyled d-flex align-items-center flex-grow-1 mb-0">
+          <li class="nav-item text-center mx-3">
+            <a class="nav-link active d-block" href="home.html">Hot offers</a>
+          </li>
+          <li class="nav-item text-center mx-3">
+            <a class="nav-link active d-block" href="listing.html">Gift boxes</a>
+          </li>
+          <li class="nav-item text-center mx-3">
+            <a class="nav-link active d-block" href="product.html">Projects</a>
+          </li>
+          <li class="nav-item text-center mx-3">
+            <a class="nav-link active d-block" href="listing.html">Menu items</a>
+          </li>
+          <li class="nav-item text-center mx-3 dropdown">
+            <a
+              class="nav-link active d-block dropdown-toggle"
+              href="#"
+              data-bs-toggle="dropdown"
+              >Help</a
+            >
+            <ul class="dropdown-menu">
+              <li><a href="#">Contact through mail</a></li>
+              <li><a href="#">Contact through cell phone</a></li>
+            </ul>
+          </li>
+        </ul>
+        <ul class="list-unstyled d-flex mb-0">
+          <li class="nav-item text-center me-2">
+            <select class="form-select form-select-sm" style="min-width: 120px">
+              <option selected>English,USD</option>
+              <option>German,EUR</option>
+              <option>French,EUR</option>
+              <option>Spanish,EUR</option>
+              <option>Japanese,JPY</option>
+            </select>
+          </li>
+          <li class="nav-item text-center me-5">
+            <select class="form-select form-select-sm" style="min-width: 120px">
+              <option selected>Ship to Pak</option>
+              <option>German,EUR</option>
+              <option>French,EUR</option>
+              <option>Spanish,EUR</option>
+              <option>Japanese,JPY</option>
+            </select>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <div
+      class="container my-3 d-flex flex-column flex-lg-row gap-3 main-section"
+    >
+      <div class="col-12 col-lg-3">
+        <div class="d-flex">
+          <ul class="list-unstyled list1">
+            <li>
+              <a href="#" class="active-category">Automobiles</a>
+            </li>
+            <li><a href="#">Clothes and wear</a></li>
+            <li><a href="#">Home interiors</a></li>
+            <li><a href="#">Computer and tech</a></li>
+            <li><a href="#">Tools,equipments</a></li>
+            <li><a href="#">Sports and outdoor</a></li>
+            <li><a href="#">Animal and pets</a></li>
+            <li><a href="#">Machinery and tools</a></li>
+            <li><a href="#">More cateogory</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5 banner-col">
+        <img src="assets/images/Banner-board-800x420 2.png" class="firstimg" />
+        <div class="imgText">
+          <h1 style="font-size: 25px">Latest trending</h1>
+          <h2 style="font-weight: bold">Electronic items</h2>
+          <button class="imgbtn">Learn more</button>
+        </div>
+      </div>
+      <div class="">
+        <div class="d-flex flex-nowrap align-items-start gap-3 head2 p-2">
+          <img src="assets/images/profile.avif" class="img2" />
+          <div>
+            <h4 class="mb-1 fo">Hi,user</h4>
+            <h4 class="mb-0 fo2">Let's get started</h4>
+            <button class="mt-3 jbtn">Join now</button>
+            <button class="d-block mt-2 jbtn3">Log in</button>
+          </div>
+        </div>
+        <div class="mt-3">
+          <h3 class="block ps-3 py-3">
+            Get US $10 off<br />
+            with a new<br />
+            supplier
+          </h3>
+        </div>
+        <div class="mt-3">
+          <h3 class="block2 ps-3 py-3">
+            Send quotes with<br />supplier<br />preferences
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div class="container deals-section">
+      <div class="deals-info">
+        <h3>Deals and offers</h3>
+        <p style="color: rgb(144, 144, 144)">Hygiene equipments</p>
+        <div class="deal-time-list">
+          <h3 class="deal-time-box">
+            04
+            <span>Days</span>
+          </h3>
+          <h3 class="deal-time-box">
+            13
+            <span>Hour</span>
+          </h3>
+          <h3 class="deal-time-box">
+            34
+            <span>Minutes</span>
+          </h3>
+          <h3 class="deal-time-box">
+            56
+            <span>Seconds</span>
+          </h3>
+        </div>
+      </div>
+      <div class="deal-product">
+        <div class="d-flex flex-column">
+          <img src="assets/images/8.png" style="height: 100px; width: 100px" />
+          <span>Smart Watches</span>
+          <p class="off">-25%</p>
+        </div>
+      </div>
+      <div class="deal-product">
+        <div class="d-flex flex-column">
+          <img
+            src="assets/images/image 34.png"
+            style="height: 100px; width: 100px"
+          />
+          <span>Laptops</span>
+          <p class="off">-15%</p>
+        </div>
+      </div>
+      <div class="deal-product">
+        <div class="d-flex flex-column">
+          <img src="assets/images/6.png" style="height: 100px; width: 100px" />
+          <span>GoPro camera</span>
+          <p class="off">-40%</p>
+        </div>
+      </div>
+      <div class="deal-product">
+        <div class="d-flex flex-column">
+          <img
+            src="assets/images/image 29.png"
+            style="height: 100px; width: 100px"
+          />
+          <span>Headphones</span>
+          <p class="off">-25%</p>
+        </div>
+      </div>
+      <div class="deal-product">
+        <div class="d-flex flex-column">
+          <img
+            src="assets/images/image 23.png"
+            style="height: 100px; width: 100px"
+          />
+          <span>Canon cameras</span>
+          <p class="off">-25%</p>
+        </div>
+      </div>
+    </div>
+    <div class="container my-3">
+      <div class="category-section d-flex">
+        <div class="category-banner">
+          <img src="assets/images/Group 969.png" class="backimg" />
+          <h3>Home and <br />outdoor</h3>
+          <button class="backimgbtn">Source now</button>
+        </div>
+        <div class="category-products">
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Soft chairs</span><small>From</small>
+              <p>USD 19</p>
+            </div>
+            <img src="assets/images/1.png" alt="Soft chairs" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Sofa &amp; chair</span><small>From</small>
+              <p>USD 19</p>
+            </div>
+            <img src="assets/images/6.png" alt="Sofa & chair" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Kitchen dishes</span><small>From</small>
+              <p>USD 19</p>
+            </div>
+            <img src="assets/images/image 93.png" alt="Kitchen dishes" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Smart watches</span><small>From</small>
+              <p>USD 19</p>
+            </div>
+            <img src="assets/images/8 (2).png" alt="Smart watches" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Kitchen mixer</span><small>From</small>
+              <p>USD 100</p>
+            </div>
+            <img src="assets/images/9.png" alt="Kitchen mixer" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Blenders</span><small>From</small>
+              <p>USD 39</p>
+            </div>
+            <img src="assets/images/8.png" alt="Blenders" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Home appliance</span><small>From</small>
+              <p>USD 19</p>
+            </div>
+            <img src="assets/images/7.png" alt="Home appliance" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Coffee maker</span><small>From</small>
+              <p>USD 10</p>
+            </div>
+            <img src="assets/images/coffee.avif" alt="Coffee maker" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container my-3">
+      <div class="category-section d-flex">
+        <div class="category-banner electronics-banner">
+          <img src="assets/images/image 98.png" class="backimg" />
+          <h3>Consumer electronics <br />and gadgets</h3>
+          <button class="backimgbtn">Source now</button>
+        </div>
+        <div class="category-products">
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Smart watches</span><small>From</small>
+              <p>USD 19</p>
+            </div>
+            <img src="assets/images/8 (2).png" alt="Smart watches" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Cameras</span><small>From</small>
+              <p>USD 89</p>
+            </div>
+            <img src="assets/images/6 (2).png" alt="Cameras" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Headphones</span><small>From</small>
+              <p>USD 10</p>
+            </div>
+            <img src="assets/images/image 29.png" alt="Headphones" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Smart watches</span><small>From</small>
+              <p>USD 80</p>
+            </div>
+            <img src="assets/images/8 (2).png" alt="Smart watches" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Gaming set</span><small>From</small>
+              <p>USD 35</p>
+            </div>
+            <img src="assets/images/image 86.png" alt="Gaming set" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Laptops &amp; PC</span><small>From</small>
+              <p>USD 340</p>
+            </div>
+            <img src="assets/images/image 34.png" alt="Laptops & PC" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Smartphones</span><small>From</small>
+              <p>USD 19</p>
+            </div>
+            <img src="assets/images/image 23.png" alt="Smartphones" />
+          </div>
+          <div class="cat-product-card">
+            <div class="cat-text">
+              <span>Electric kettle</span><small>From</small>
+              <p>USD 240</p>
+            </div>
+            <img src="assets/images/image 85.png" alt="Electric kettle" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="easy-section my-4">
+      <div class="container easy-wrap d-flex align-items-start gap-4">
+        <div class="easy-text">
+          <h2>An easy way to send <br />requests to all suppliers</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt.
+          </p>
+        </div>
+        <div class="easy-form">
+          <h4 class="easy-form-title">Send quote to suppliers</h4>
+          <div class="mb-2">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="What item you need?"
+            />
+          </div>
+          <div class="mb-2">
+            <textarea
+              class="form-control"
+              rows="3"
+              placeholder="Type more details"
+            ></textarea>
+          </div>
+          <div class="d-flex gap-2 mb-2">
+            <input type="number" class="form-control" placeholder="Quantity" />
+            <select class="form-select">
+              <option>Pcs</option>
+              <option>Kg</option>
+              <option>Box</option>
+            </select>
+          </div>
+          <button class="btn btn-primary send-btn">Send inquiry</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="container recommended-section">
+      <h2 class="recommended-title">Recommended items</h2>
+      <div class="recommended-grid">
+        <article class="recommended-card">
+          <img src="assets/images/Bitmap.png" alt="T-shirt" />
+          <div class="recommended-content">
+            <h4>$10.30</h4>
+            <p>T-shirts with multiple colors, for men</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/2 1.png" alt="Jacket" />
+          <div class="recommended-content">
+            <h4>$10.30</h4>
+            <p>Jacket for men brown color</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/image 30.png" alt="Coat" />
+          <div class="recommended-content">
+            <h4>$12.50</h4>
+            <p>Blue winter coat medium size</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/image 24.png" alt="Wallet" />
+          <div class="recommended-content">
+            <h4>$34.00</h4>
+            <p>Leather bag for men</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/image 26.png" alt="Shorts" />
+          <div class="recommended-content">
+            <h4>$9.99</h4>
+            <p>Jeans bag for travel</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/image 29.png" alt="Headphones" />
+          <div class="recommended-content">
+            <h4>$8.99</h4>
+            <p>Headset for gaming with mic</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/6 (2).png" alt="Backpack" />
+          <div class="recommended-content">
+            <h4>$80.30</h4>
+            <p>Canon camera</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/image 89.png" alt="Kettle" />
+          <div class="recommended-content">
+            <h4>$50.95</h4>
+            <p>Stylish Plant for home</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/image 85.png" alt="Kettle" />
+          <div class="recommended-content">
+            <h4>$10.95</h4>
+            <p>Kettle for home</p>
+          </div>
+        </article>
+        <article class="recommended-card">
+          <img src="assets/images/coffee.avif" alt="Kettle" />
+          <div class="recommended-content">
+            <h4>$30.95</h4>
+            <p>Coffee machine for home</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container services-section">
+      <h2 class="services-title">Our extra services</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <img
+            src="assets/images/Mask group.png"
+            alt="Source from industry hubs"
+          />
+          <div class="service-card-body">
+            <h3>Source from<br />Industry Hubs</h3>
+            <span class="service-icon"
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></span>
+          </div>
+        </article>
+        <article class="service-card">
+          <img
+            src="assets/images/Mask group (1).png"
+            alt="Customize your products"
+          />
+          <div class="service-card-body">
+            <h3>Customize Your<br />Products</h3>
+            <span class="service-icon"
+              ><i class="fa-solid fa-box-open"></i
+            ></span>
+          </div>
+        </article>
+        <article class="service-card">
+          <img
+            src="assets/images/image 106.png"
+            alt="Fast and reliable shipping"
+          />
+          <div class="service-card-body">
+            <h3>Fast, reliable shipping<br />by ocean or air</h3>
+            <span class="service-icon"
+              ><i class="fa-solid fa-paper-plane"></i
+            ></span>
+          </div>
+        </article>
+        <article class="service-card">
+          <img src="assets/images/image 107.png" alt="Product monitoring" />
+          <div class="service-card-body">
+            <h3>Product monitoring<br />and inspection</h3>
+            <span class="service-icon"
+              ><i class="fa-solid fa-shield-halved"></i
+            ></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container services-section suppliers-section">
+      <h2 class="services-title">Suppliers by region</h2>
+      <div class="suppliers-grid">
+        <article class="supplier-item">
+          <img src="assets/images/AE@2x.png" alt="United Arab Emirates flag" />
+          <div class="supplier-copy">
+            <p>Arabic Emirates</p>
+            <span>shopname.ae</span>
+          </div>
+        </article>
+        <article class="supplier-item">
+          <img src="assets/images/GB@2x.png" alt="United Kingdom flag" />
+          <div class="supplier-copy">
+            <p>United Kingdom</p>
+            <span>shopname.co.uk</span>
+          </div>
+        </article>
+        <article class="supplier-item">
+          <img src="assets/images/US@2x.png" alt="United States flag" />
+          <div class="supplier-copy">
+            <p>United States</p>
+            <span>shopname.us</span>
+          </div>
+        </article>
+        <article class="supplier-item">
+          <img src="assets/images/RU@2x.png" alt="Russia flag" />
+          <div class="supplier-copy">
+            <p>Russia</p>
+            <span>shopname.ru</span>
+          </div>
+        </article>
+        <article class="supplier-item">
+          <img src="assets/images/DK@2x.png" alt="Denmark flag" />
+          <div class="supplier-copy">
+            <p>Denmark</p>
+            <span>denmark.com.dk</span>
+          </div>
+        </article>
+        <article class="supplier-item">
+          <img src="assets/images/FR@2x.png" alt="France flag" />
+          <div class="supplier-copy">
+            <p>France</p>
+            <span>shopname.com.fr</span>
+          </div>
+        </article>
+        <article class="supplier-item">
+          <img src="assets/images/DE@2x.png" alt="Germany flag" />
+          <div class="supplier-copy">
+            <p>Germany</p>
+            <span>shopname.de</span>
+          </div>
+        </article>
+        <article class="supplier-item">
+          <img src="assets/images/IT@2x.png" alt="Italy flag" />
+          <div class="supplier-copy">
+            <p>Italy</p>
+            <span>shopname.it</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container web-listview">
+      <div class="lv-breadcrumb">
+        Home &gt; Clothing &gt; Men's wear &gt; Summer clothing
+      </div>
+
+      <div class="lv-toolbar">
+        <p><strong>12,911</strong> items in <span>Mobile accessory</span></p>
+        <div class="lv-toolbar-actions">
+          <label> <input type="checkbox" checked /> Verified only </label>
+          <select aria-label="Sort products">
+            <option>Featured</option>
+            <option>Newest</option>
+            <option>Price: low to high</option>
+          </select>
+          <button type="button" class="lv-view-btn" aria-label="Grid view">
+            <i class="fa-solid fa-grip"></i>
+          </button>
+          <button
+            type="button"
+            class="lv-view-btn active"
+            aria-label="List view"
+          >
+            <i class="fa-solid fa-list"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="lv-layout">
+        <aside class="lv-sidebar">
+          <div class="lv-filter-group">
+            <h4>Category</h4>
+            <a href="#">Mobile accessory</a>
+            <a href="#">Electronics</a>
+            <a href="#">Smartphones</a>
+            <a href="#">Modern tech</a>
+            <a href="#" class="show-all">See all</a>
+          </div>
+
+          <div class="lv-filter-group">
+            <h4>Brands</h4>
+            <label><input type="checkbox" checked /> Samsung</label>
+            <label><input type="checkbox" checked /> Apple</label>
+            <label><input type="checkbox" /> Huawei</label>
+            <label><input type="checkbox" /> Poco</label>
+            <label><input type="checkbox" /> Lenovo</label>
+            <a href="#" class="show-all">See all</a>
+          </div>
+
+          <div class="lv-filter-group">
+            <h4>Features</h4>
+            <label><input type="checkbox" /> Metallic</label>
+            <label><input type="checkbox" /> Plastic cover</label>
+            <label><input type="checkbox" /> 8GB Ram</label>
+            <label><input type="checkbox" /> Super power</label>
+            <label><input type="checkbox" /> Large memory</label>
+            <a href="#" class="show-all">See all</a>
+          </div>
+
+          <div class="lv-filter-group">
+            <h4>Price range</h4>
+            <input type="range" min="0" max="1000" value="450" />
+            <div class="price-inputs">
+              <input type="number" placeholder="Min" />
+              <input type="number" placeholder="Max" />
+            </div>
+            <button type="button">Apply</button>
+          </div>
+
+          <div class="lv-filter-group">
+            <h4>Condition</h4>
+            <label><input type="radio" name="condition" checked /> Any</label>
+            <label><input type="radio" name="condition" /> Refurbished</label>
+            <label><input type="radio" name="condition" /> Brand new</label>
+            <label><input type="radio" name="condition" /> Old items</label>
+          </div>
+
+          <div class="lv-filter-group">
+            <h4>Ratings</h4>
+            <label><input type="checkbox" /> ★★★★★</label>
+            <label><input type="checkbox" /> ★★★★☆</label>
+            <label><input type="checkbox" /> ★★★☆☆</label>
+          </div>
+        </aside>
+
+        <div class="lv-results">
+          <article class="lv-product-card">
+            <img src="assets/images/image 33.png" alt="Canon camera EO5" />
+            <div class="lv-product-content">
+              <h3>Canon Cera EO5 2000, Black 10x zoom</h3>
+              <div class="price-line">
+                <strong>$998.00</strong>
+                <span class="old-price">$1128.00</span>
+              </div>
+              <p class="meta">
+                <span class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-score">7.5</span>
+                <span class="dot">·</span>
+                154 orders
+                <span class="dot">·</span>
+                <span class="shipping">Free Shipping</span>
+              </p>
+              <p class="desc">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+              <div class="lv-card-actions">
+                <a href="#">View details</a>
+                <button type="button" class="btn btn-primary btn-sm">
+                  Buy now
+                </button>
+              </div>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save item">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </article>
+
+          <article class="lv-product-card">
+            <img src="assets/images/image 23.png" alt="GoPro camera" />
+            <div class="lv-product-content">
+              <h3>GoPro HERO6 4K Action Camera - Black</h3>
+              <div class="price-line">
+                <strong>$998.00</strong>
+                <span class="old-price">$1128.00</span>
+              </div>
+              <p class="meta">
+                <span class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-score">7.5</span>
+                <span class="dot">·</span>
+                154 orders
+                <span class="dot">·</span>
+                <span class="shipping">Free Shipping</span>
+              </p>
+              <p class="desc">
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <div class="lv-card-actions">
+                <a href="#">View details</a>
+                <button type="button" class="btn btn-primary btn-sm">
+                  Buy now
+                </button>
+              </div>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save item">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </article>
+
+          <article class="lv-product-card">
+            <img src="assets/images/image 32.png" alt="Laptop" />
+            <div class="lv-product-content">
+              <h3>GoPro HERO6 4K Action Camera - Black</h3>
+              <div class="price-line">
+                <strong>$998.00</strong>
+                <span class="old-price">$1128.00</span>
+              </div>
+              <p class="meta">
+                <span class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-score">7.5</span>
+                <span class="dot">·</span>
+                154 orders
+                <span class="dot">·</span>
+                <span class="shipping">Free Shipping</span>
+              </p>
+              <p class="desc">
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <div class="lv-card-actions">
+                <a href="#">View details</a>
+                <button type="button" class="btn btn-primary btn-sm">
+                  Buy now
+                </button>
+              </div>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save item">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </article>
+
+          <article class="lv-product-card">
+            <img src="assets/images/8 (2).png" alt="Laptop" />
+            <div class="lv-product-content">
+              <h3>GoPro SmartWatch - Black</h3>
+              <div class="price-line">
+                <strong>$998.00</strong>
+                <span class="old-price">$1128.00</span>
+              </div>
+              <p class="meta">
+                <span class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-score">7.5</span>
+                <span class="dot">·</span>
+                154 orders
+                <span class="dot">·</span>
+                <span class="shipping">Free Shipping</span>
+              </p>
+              <p class="desc">
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <div class="lv-card-actions">
+                <a href="#">View details</a>
+                <button type="button" class="btn btn-primary btn-sm">
+                  Buy now
+                </button>
+              </div>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save item">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </article>
+
+          <article class="lv-product-card">
+            <img src="assets/images/image 86.png" alt="Watch" />
+            <div class="lv-product-content">
+              <h3>GoPro Headphone - White</h3>
+              <div class="price-line">
+                <strong>$998.00</strong>
+                <span class="old-price">$1128.00</span>
+              </div>
+              <p class="meta">
+                <span class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-score">7.5</span>
+                <span class="dot">·</span>
+                154 orders
+                <span class="dot">·</span>
+                <span class="shipping">Free Shipping</span>
+              </p>
+              <p class="desc">
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <div class="lv-card-actions">
+                <a href="#">View details</a>
+                <button type="button" class="btn btn-primary btn-sm">
+                  Buy now
+                </button>
+              </div>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save item">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </article>
+
+          <article class="lv-product-card">
+            <img src="assets/images/image 34.png" alt="Headphones" />
+            <div class="lv-product-content">
+              <h3>GoPro Laptop - Black</h3>
+              <div class="price-line">
+                <strong>$998.00</strong>
+                <span class="old-price">$1128.00</span>
+              </div>
+              <p class="meta">
+                <span class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-score">7.5</span>
+                <span class="dot">·</span>
+                154 orders
+                <span class="dot">·</span>
+                <span class="shipping">Free Shipping</span>
+              </p>
+              <p class="desc">
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <div class="lv-card-actions">
+                <a href="#">View details</a>
+                <button type="button" class="btn btn-primary btn-sm">
+                  Buy now
+                </button>
+              </div>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save item">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </article>
+        </div>
+
+        <div class="lv-pagination" aria-label="Listing pagination">
+          <button type="button" class="lv-page-btn" aria-label="Previous page">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" class="lv-page-btn active">1</button>
+          <button type="button" class="lv-page-btn">2</button>
+          <button type="button" class="lv-page-btn">3</button>
+          <button type="button" class="lv-page-btn" aria-label="Next page">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container web-gridview">
+      <div class="lv-breadcrumb">
+        Home &gt; Clothing &gt; Men's wear &gt; Summer clothing
+      </div>
+
+      <div class="lv-layout">
+        <aside class="lv-sidebar">
+          <div class="lv-filter-group">
+            <h4>Category</h4>
+            <a href="#">Mobile accessory</a>
+            <a href="#">Electronics</a>
+            <a href="#">Smartphones</a>
+            <a href="#">Modern tech</a>
+            <a href="#" class="show-all">See all</a>
+          </div>
+
+          <div class="lv-filter-group">
+            <h4>Brands</h4>
+            <label><input type="checkbox" checked /> Samsung</label>
+            <label><input type="checkbox" checked /> Apple</label>
+            <label><input type="checkbox" /> Huawei</label>
+            <label><input type="checkbox" /> Poco</label>
+            <label><input type="checkbox" /> Lenovo</label>
+            <a href="#" class="show-all">See all</a>
+          </div>
+
+          <div class="lv-filter-group">
+            <h4>Features</h4>
+            <label><input type="checkbox" checked /> Metallic</label>
+            <label><input type="checkbox" /> Plastic cover</label>
+            <label><input type="checkbox" /> 8GB Ram</label>
+            <label><input type="checkbox" /> Super power</label>
+            <label><input type="checkbox" /> Large memory</label>
+            <a href="#" class="show-all">See all</a>
+          </div>
+
+          <div class="lv-filter-group lv-collapsed">
+            <h4>
+              <span>Price range</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </h4>
+          </div>
+
+          <div class="lv-filter-group lv-collapsed">
+            <h4>
+              <span>Condition</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </h4>
+          </div>
+          <div class="lv-filter-group lv-collapsed">
+            <h4>
+              <span>Ratings</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </h4>
+          </div>
+          <div class="lv-filter-group lv-collapsed">
+            <h4>
+              <span>Manufacturer</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </h4>
+          </div>
+        </aside>
+
+        <div class="lv-main">
+          <div class="lv-toolbar">
+            <p>
+              <strong>12,911</strong> items in <span>Mobile accessory</span>
+            </p>
+            <div class="lv-toolbar-actions">
+              <label> <input type="checkbox" checked /> Verified only </label>
+              <select aria-label="Sort products">
+                <option>Featured</option>
+                <option>Newest</option>
+                <option>Price: low to high</option>
+              </select>
+              <button
+                type="button"
+                class="lv-view-btn active"
+                aria-label="Grid view"
+              >
+                <i class="fa-solid fa-grip"></i>
+              </button>
+              <button type="button" class="lv-view-btn" aria-label="List view">
+                <i class="fa-solid fa-list"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="lv-chips">
+            <button type="button">
+              Samsung <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button type="button">
+              Apple <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button type="button">
+              Poco <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button type="button">
+              Metallic <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button type="button">
+              4 star <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button type="button">
+              3 star <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="#">Clear all filter</a>
+          </div>
+
+          <div class="lv-results-grid">
+            <article class="lv-product-tile">
+              <img src="assets/images/image 33.png" alt="Phone" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/image 32.png" alt="Phone" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/image 23.png" alt="Camera" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/image 34.png" alt="Laptop" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/image 29.png" alt="Watch" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/6 (2).png" alt="Phone" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/image 86.png" alt="Laptop" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/8 (2).png" alt="Watch" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+            <article class="lv-product-tile">
+              <img src="assets/images/iPhone.png" alt="Phone" />
+              <p>$99.50 <span>$1128.00</span></p>
+              <div class="tile-rating">★★★★★ <span>7.5</span></div>
+              <small>GoPro HERO6 4K Action Camera - Black</small>
+              <button type="button" class="btn btn-primary btn-sm tile-buy-btn">
+                Buy now
+              </button>
+              <button type="button" class="wish-btn">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </article>
+          </div>
+
+          <div class="lv-load-more-wrap">
+            <button type="button" class="btn btn-light lv-load-more">
+              Load more
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container order-grid py-4">
+      <div class="lv-breadcrumb">
+        Home &gt; Clothing &gt; Men's wear &gt; Summer clothing
+      </div>
+      <div class="order-top-card">
+        <div class="order-gallery-block">
+          <img
+            src="assets/images/Group 1004.png"
+            class="order-main-img"
+            alt="Product main"
+          />
+          <div class="order-thumbs">
+            <img src="assets/images/Bitmap.png" alt="thumb" />
+            <img src="assets/images/2 1.png" alt="thumb" />
+            <img src="assets/images/image 30.png" alt="thumb" />
+            <img
+              src="assets/images/Group 1004.png"
+              alt="thumb"
+              class="active"
+            />
+            <img src="assets/images/image 26.png" alt="thumb" />
+            <img src="assets/images/image 24.png" alt="thumb" />
+          </div>
+        </div>
+
+        <div class="order-main-info">
+          <p class="stock-line"><i class="fa-solid fa-check"></i> In stock</p>
+          <h3>Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h3>
+          <div class="order-rating-line">
+            <span class="stars">★★★★★</span>
+            <span class="score">9.3</span>
+            <span>32 reviews</span>
+            <span>154 sold</span>
+          </div>
+
+          <div class="order-pricing-grid">
+            <div>
+              <strong>$98.00</strong>
+              <small>50-100 pcs</small>
+            </div>
+            <div>
+              <strong>$90.00</strong>
+              <small>100-700 pcs</small>
+            </div>
+            <div>
+              <strong>$78.00</strong>
+              <small>700+ pcs</small>
+            </div>
+          </div>
+
+          <div class="order-size-row">
+            <label for="productSize">Size</label>
+            <select
+              id="productSize"
+              class="form-select form-select-sm order-size-select"
+            >
+              <option value="S">Small (S)</option>
+              <option value="M" selected>Medium (M)</option>
+              <option value="L">Large (L)</option>
+              <option value="XL">Extra Large (XL)</option>
+            </select>
+            <span id="selectedSizeText" class="selected-size-text"
+              >Selected: Medium (M)</span
+            >
+          </div>
+
+          <button type="button" class="btn btn-primary order-add-cart-btn">
+            Add to cart
+          </button>
+
+          <ul class="order-specs">
+            <li><span>Price:</span><strong>Negotiable</strong></li>
+            <li><span>Type:</span><strong>Classic shoes</strong></li>
+            <li><span>Material:</span><strong>Plastic material</strong></li>
+            <li><span>Design:</span><strong>Modern nice</strong></li>
+            <li>
+              <span>Customization:</span>
+              <strong>Customized logo and custom packages</strong>
+            </li>
+            <li><span>Protection:</span><strong>Refund Policy</strong></li>
+            <li>
+              <span>Warranty:</span><strong>2 years full warranty</strong>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="order-seller-card">
+          <div class="seller-head">
+            <span class="seller-avatar">R</span>
+            <div>
+              <p>Supplier</p>
+              <strong>Guanjoi Trading LLC</strong>
+            </div>
+          </div>
+          <p class="seller-row">
+            <i class="fa-solid fa-location-dot"></i> Germany, Berlin
+          </p>
+          <p class="seller-row">
+            <i class="fa-regular fa-circle-check"></i> Verified Seller
+          </p>
+          <p class="seller-row">
+            <i class="fa-solid fa-globe"></i> Worldwide shipping
+          </p>
+          <button type="button" class="btn btn-primary w-100">
+            Send inquiry
+          </button>
+          <button type="button" class="btn btn-light w-100 mt-2">
+            Seller's profile
+          </button>
+          <a href="#" class="save-later-link"
+            ><i class="fa-regular fa-heart mt-1"></i> Save for later</a
+          >
+        </aside>
+      </div>
+
+      <div class="order-bottom-grid">
+        <div class="order-desc-card">
+          <div class="order-tabs">
+            <a href="#" class="active">Description</a>
+            <a href="#">Reviews</a>
+            <a href="#">Shipping</a>
+            <a href="#">About seller</a>
+          </div>
+          <div class="order-desc-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore eu fugiat
+              nulla pariatur.<br />
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore eu fugiat
+              nulla pariatur.<br />
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo,
+              enim? Voluptatibus aperiam sequi beatae architecto deleniti!
+            </p>
+            <div
+              class="order-info-table"
+              role="table"
+              aria-label="Product details"
+            >
+              <div role="row"><span>Model</span><strong>#8786867</strong></div>
+              <div role="row">
+                <span>Style</span><strong>Classic style</strong>
+              </div>
+              <div role="row">
+                <span>Certificate</span><strong>ISO-898921212</strong>
+              </div>
+              <div role="row">
+                <span>Size</span><strong>34mm x 450mm x 19mm</strong>
+              </div>
+              <div role="row"><span>Memory</span><strong>36GB RAM</strong></div>
+            </div>
+            <ul class="order-feature-list">
+              <li>Some great feature name here</li>
+              <li>Lorem ipsum dolor sit amet, consectetur</li>
+              <li>Duis aute irure dolor in reprehenderit</li>
+              <li>Some great feature name here</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="order-like-card">
+          <h4>You may like</h4>
+          <article>
+            <img src="assets/images/2 1.png" alt="related" />
+            <div>
+              <p>Men Blazers Sets Elegant Formal</p>
+              <span>$7.00 - $99.50</span>
+            </div>
+          </article>
+          <article>
+            <img src="assets/images/Bitmap.png" alt="related" />
+            <div>
+              <p>Men Shirt Sleeve Polo Contrast</p>
+              <span>$7.00 - $99.50</span>
+            </div>
+          </article>
+          <article>
+            <img src="assets/images/apple.avif" alt="related" />
+            <div>
+              <p>Apple Watch Series Space Gray</p>
+              <span>$7.00 - $99.50</span>
+            </div>
+          </article>
+          <article>
+            <img src="assets/images/image 26.png" alt="related" />
+            <div>
+              <p>Travel Bag</p>
+              <span>$8.00 - $19.50</span>
+            </div>
+          </article>
+          <article>
+            <img src="assets/images/image 30.png" alt="related" />
+            <div>
+              <p>Coat for Men</p>
+              <span>$10.00 - $200.50</span>
+            </div>
+          </article>
+        </aside>
+      </div>
+      <div class="order-related-card">
+        <h4>Related products</h4>
+        <div class="order-related-row">
+          <article>
+            <img src="assets/images/Smart-Watch.jpg" alt="Wallet" />
+            <p>Apple Watch</p>
+            <span>$32.00 - $40.00</span>
+          </article>
+          <article>
+            <img src="assets/images/for kids.jpg" alt="Watch" />
+            <p>Smart Watch for Kids</p>
+            <span>$12.00 - $30.00</span>
+          </article>
+          <article>
+            <img src="assets/images/macbook.webp" alt="Headphone" />
+            <p>Macbook</p>
+            <span>$132.00 - $240.00</span>
+          </article>
+          <article>
+            <img src="assets/images/6 (2).png" alt="Shorts" />
+            <p>HPro Camera</p>
+            <span>$62.00 - $140.00</span>
+          </article>
+          <article>
+            <img src="assets/images/Group 1004.png" alt="Kettle" />
+            <p>T-shirts for men</p>
+            <span>$12.00 - $240.00</span>
+          </article>
+          <article>
+            <img src="assets/images/image 26.png" alt="Bag" />
+            <p>Travel Bags</p>
+            <span>$32.00 - $140.00</span>
+          </article>
+        </div>
+      </div>
+      <div class="order-discount-banner">
+        <div>
+          <h5>Super discount on more than 100 USD</h5>
+          <p>Have you ever finally just write dummy info</p>
+        </div>
+        <button type="button" class="btn btn-warning">Shop now</button>
+      </div>
+    </section>
+
+    <section class="container cart-section pb-4">
+      <div class="cart-layout">
+        <div class="cart-main-card">
+          <h3>My cart (3)</h3>
+
+          <article class="cart-item-row">
+            <img src="assets/images/Bitmap.png" alt="cart item" />
+            <div class="cart-item-copy">
+              <h4>T-shirts with multiple colors, for men and lady</h4>
+              <p>Size: medium, Color: blue, Material: Plastic</p>
+              <p>Seller: Artel Market</p>
+              <div class="cart-item-actions">
+                <button type="button" class="btn btn-sm btn-light btn-remove">
+                  Remove
+                </button>
+                <button type="button" class="btn btn-sm btn-light btn-save">
+                  Save for later
+                </button>
+              </div>
+            </div>
+            <div class="cart-item-side">
+              <strong>$78.99</strong>
+              <select aria-label="Qty 9">
+                <option>Qty: 9</option>
+                <option>Qty: 8</option>
+                <option>Qty: 7</option>
+              </select>
+            </div>
+          </article>
+
+          <article class="cart-item-row">
+            <img src="assets/images/image 26.png" alt="cart item" />
+            <div class="cart-item-copy">
+              <h4>Travel bags with multiple colors, for men and lady</h4>
+              <p>Size: medium, Color: blue, Material: Plastic</p>
+              <p>Seller: Best factory LLC</p>
+              <div class="cart-item-actions">
+                <button type="button" class="btn btn-sm btn-light btn-remove">
+                  Remove
+                </button>
+                <button type="button" class="btn btn-sm btn-light btn-save">
+                  Save for later
+                </button>
+              </div>
+            </div>
+            <div class="cart-item-side">
+              <strong>$39.00</strong>
+              <select aria-label="Qty 3">
+                <option>Qty: 3</option>
+                <option>Qty: 2</option>
+                <option>Qty: 1</option>
+              </select>
+            </div>
+          </article>
+
+          <article class="cart-item-row">
+            <img src="assets/images/image 30.png" alt="cart item" />
+            <div class="cart-item-copy">
+              <h4>Coats with multiple colors, for men and lady</h4>
+              <p>Size: medium, Color: blue, Material: Plastic</p>
+              <p>Seller: Artel Market</p>
+              <div class="cart-item-actions">
+                <button type="button" class="btn btn-sm btn-light btn-remove">
+                  Remove
+                </button>
+                <button type="button" class="btn btn-sm btn-light btn-save">
+                  Save for later
+                </button>
+              </div>
+            </div>
+            <div class="cart-item-side">
+              <strong>$170.50</strong>
+              <select aria-label="Qty 1">
+                <option>Qty: 1</option>
+                <option>Qty: 2</option>
+                <option>Qty: 3</option>
+              </select>
+            </div>
+          </article>
+
+          <div class="cart-main-actions">
+            <button type="button" class="btn btn-primary btn-back-shop">
+              <i class="fa-solid fa-arrow-left"></i> Back to shop
+            </button>
+            <a href="#">Remove all</a>
+          </div>
+        </div>
+
+        <aside class="cart-side-col">
+          <div class="coupon-card">
+            <p>Have a coupon?</p>
+            <div class="coupon-row">
+              <input
+                type="text"
+                placeholder="Add coupon"
+                aria-label="Add coupon"
+              />
+              <button type="button" class="btn btn-light">Apply</button>
+            </div>
+          </div>
+
+          <div class="summary-card">
+            <div class="summary-row">
+              <span>Subtotal:</span><strong>$1403.97</strong>
+            </div>
+            <div class="summary-row">
+              <span>Discount:</span
+              ><strong class="text-danger">- $60.00</strong>
+            </div>
+            <div class="summary-row">
+              <span>Tax:</span><strong class="text-success">+ $14.00</strong>
+            </div>
+            <div class="summary-row total">
+              <span>Total:</span><strong>$1357.97</strong>
+            </div>
+            <button type="button" class="btn btn-success w-100">
+              Checkout
+            </button>
+            <div class="pay-icons">
+              <span>VISA</span>
+              <span>MC</span>
+              <span>AE</span>
+              <span>PAY</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="cart-service-strip">
+        <article>
+          <i class="fa-solid fa-lock"></i>
+          <div>
+            <strong>Secure payment</strong>
+            <span>Have you ever finally just</span>
+          </div>
+        </article>
+        <article>
+          <i class="fa-regular fa-comment-dots"></i>
+          <div>
+            <strong>Customer support</strong>
+            <span>Have you ever finally just</span>
+          </div>
+        </article>
+        <article>
+          <i class="fa-solid fa-truck-fast"></i>
+          <div>
+            <strong>Free delivery</strong>
+            <span>Have you ever finally just</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="cart-save-card">
+        <h4>Saved for later</h4>
+        <div class="cart-save-grid">
+          <article>
+            <img src="assets/images/image 33.png" alt="saved item" />
+            <strong>$99.50</strong>
+            <p>GoPro HERO6 4K Action Camera - Black</p>
+            <button type="button" class="btn btn-light btn-sm">
+              <i class="fa-solid fa-cart-shopping"></i> Move to cart
+            </button>
+          </article>
+          <article>
+            <img src="assets/images/image 32.png" alt="saved item" />
+            <strong>$99.50</strong>
+            <p>GoPro HERO6 4K Action Camera - Black</p>
+            <button type="button" class="btn btn-light btn-sm">
+              <i class="fa-solid fa-cart-shopping"></i> Move to cart
+            </button>
+          </article>
+          <article>
+            <img src="assets/images/8 (2).png" alt="saved item" />
+            <strong>$99.50</strong>
+            <p>GoPro SmartWatch- Silver</p>
+            <button type="button" class="btn btn-light btn-sm">
+              <i class="fa-solid fa-cart-shopping"></i> Move to cart
+            </button>
+          </article>
+          <article>
+            <img src="assets/images/image 86.png" alt="saved item" />
+            <strong>$99.50</strong>
+            <p>GoPro Headphones - White</p>
+            <button type="button" class="btn btn-light btn-sm">
+              <i class="fa-solid fa-cart-shopping"></i> Move to cart
+            </button>
+          </article>
+        </div>
+      </div>
+
+      <div class="order-discount-banner cart-discount-banner">
+        <div>
+          <h5>Super discount on more than 100 USD</h5>
+          <p>Have you ever finally just write dummy info</p>
+        </div>
+        <button type="button" class="btn btn-warning">Shop now</button>
+      </div>
+    </section>
+
+    <div
+      class="container-fluid form2 py-5 d-flex justify-content-center align-items-center text-center flex-column"
+    >
+      <h2 class="mb-0 fs-2">Subscribe on our newsletter</h2>
+      <p>
+        Get daily news on upcoming offers from many suppliers all over the world
+      </p>
+      <form class="newsletter-form" action="#" method="post">
+        <div class="newsletter-input-wrap">
+          <i class="fa-regular fa-envelope"></i>
+          <input type="email" placeholder="Email" aria-label="Email" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+
+    <footer class="site-footer py-5">
+      <div class="container footer-top">
+        <div class="footer-brand">
+          <div class="brand-wrap mb-2">
+            <i class="fa-solid fa-lock lock"></i>
+            <a class="navbar-brand" href="home.html">Brand</a>
+          </div>
+          <p>
+            Best information about the company goes here but now lorem ipsum is
+            enough.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Twitter"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Youtube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-links-wrap">
+          <div class="footer-links-col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Find store</a>
+            <a href="#">Categories</a>
+            <a href="#">Blogs</a>
+          </div>
+          <div class="footer-links-col">
+            <h4>Partnership</h4>
+            <a href="#">About Us</a>
+            <a href="#">Find store</a>
+            <a href="#">Categories</a>
+            <a href="#">Blogs</a>
+          </div>
+          <div class="footer-links-col">
+            <h4>Information</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Money Refund</a>
+            <a href="#">Shipping</a>
+            <a href="#">Contact us</a>
+          </div>
+          <div class="footer-links-col">
+            <h4>For users</h4>
+            <a href="#">Login</a>
+            <a href="#">Register</a>
+            <a href="#">Settings</a>
+            <a href="#">My Orders</a>
+          </div>
+          <div class="footer-links-col app-col">
+            <h4>Get app</h4>
+            <a
+              href="#"
+              class="app-badge"
+              aria-label="Download on the App Store"
+            >
+              <span class="badge-icon"><i class="fa-brands fa-apple"></i></span>
+              <span class="badge-copy">
+                <small>Download on the</small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+            <a href="#" class="app-badge" aria-label="Get it on Google Play">
+              <span class="badge-icon"
+                ><i class="fa-brands fa-google-play"></i
+              ></span>
+              <span class="badge-copy">
+                <small>GET IT ON</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <span>© 2026 Ecommerce.</span>
+          <div class="dropdown language-dropdown">
+            <button
+              class="btn dropdown-toggle"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <img src="assets/images/US@2x.png" alt="English flag" />
+              <span>English</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li>
+                <a class="dropdown-item" href="#">
+                  <img src="assets/images/US@2x.png" alt="English flag" />
+                  English
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">
+                  <img src="assets/images/DE@2x.png" alt="German flag" />
+                  German
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">
+                  <img src="assets/images/FR@2x.png" alt="French flag" />
+                  French
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
